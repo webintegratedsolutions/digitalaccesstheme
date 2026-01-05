@@ -1,0 +1,126 @@
+/* Theme Name: DigitalAccessTheme
+Theme URI: https://example.com/digitalaccesstheme
+Author: Web Integrated Solutions
+Author URI: https://webintegratedsolutions.com
+Description: An accessible and attractive WordPress theme for Digital Access Hub.
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: digitalaccesstheme
+Tags: accessibility-ready, custom-menu, featured-images, threaded-comments, translation-ready
+*/
+
+:root {
+  --primary-color: #007bff; /* Blue for links/buttons */
+  --text-color: #333;
+  --bg-color: #fff;
+  --contrast-text: #fff;
+  --focus-color: #ff0; /* Yellow for focus */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: var(--text-color);
+  background: var(--bg-color);
+  line-height: 1.6;
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: underline;
+}
+
+a:hover, a:focus {
+  text-decoration: none;
+}
+
+button, input[type="submit"], .cta {
+  background: var(--primary-color);
+  color: var(--contrast-text);
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+button:focus, input:focus, a:focus {
+  outline: 2px solid var(--focus-color);
+}
+
+header {
+  background: #f8f9fa;
+  padding: 20px;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 10px;
+}
+
+footer {
+  background: #343a40;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Accessibility */
+.screen-reader-text {
+  position: absolute;
+  left: -9999px;
+  top: -9999px;
+}
+
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #fff;
+  padding: 8px;
+  z-index: 100000;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* High contrast */
+body.high-contrast {
+  --text-color: #000;
+  --bg-color: #fff;
+  --primary-color: #00f;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav ul li {
+    display: block;
+  }
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #f2f2f2;
+}
+
+canvas {
+  max-width: 100%;
+  height: auto;
+}
